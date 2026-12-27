@@ -2,7 +2,8 @@
 
 > Sanitized architecture case study on natural-language SQL generation, warehouse cost guardrails, and dual-reviewer BI quality assurance[cite: 15, 16].
 
-📄 **[Download Architecture Brief (PDF)](./docs/conversational-analytics-architecture-brief.pdf)**[cite: 15, 16]
+[Conversational Analytics & BI Governance Architecture Brief.pdf](https://github.com/user-attachments/files/36900720/Conversational.Analytics.BI.Governance.Architecture.Brief.pdf)
+
 
 ---
 
@@ -12,7 +13,8 @@ This repository outlines a self-service conversational analytics workflow that t
 
 ## Architecture & Governance Flow
 
-![End-to-End Architecture and Governance Pipeline](./assets/architecture-governance-pipeline.png)
+<img width="2688" height="1512" alt="Gemini_Generated_Image (7)" src="https://github.com/user-attachments/assets/56f0f7b8-2b4b-49b7-b79a-4a3aff6cf6c7" />
+
 
 * **Prompt & Orchestration:** Scoped dataset selection, role-based token quotas, and schema context injection before query synthesis[cite: 15, 16].
 * **Read-Only Execution:** Warehouse queries run against approved views with pre-execution scan checks (hard cap at `1 TB` per query)[cite: 15, 16].
@@ -21,7 +23,8 @@ This repository outlines a self-service conversational analytics workflow that t
 
 ## Self-Service Workspace Preview
 
-![Conversational Analytics Workspace Preview](./assets/conversational-workspace-preview.png)
+<img width="2688" height="1512" alt="Gemini_Generated_Image (8)" src="https://github.com/user-attachments/assets/1bbad280-cea0-47cd-8b06-cbc4ef59f2e1" />
+
 
 * **Guided Entry:** Suggested business prompts alongside custom questions to lower BI bottlenecks[cite: 15, 16].
 * **Upfront Cost Visibility:** Dry-scan estimates surfaced before execution so analysts can spot heavy queries early[cite: 15, 16].
