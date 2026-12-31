@@ -32,6 +32,7 @@ Rather than treating AI output as ground truth, the design pairs prompt orchestr
 * **Standardized Visual Output:** Direct chart rendering with explicit units, period labels, and exportable audit context.
 
 ## Benchmark & Guardrail Summary
+<img width="2688" height="1512" alt="Gemini_Generated_Image (30)" src="https://github.com/user-attachments/assets/31a2a453-33bb-4a0d-a227-28bed6236d38" />
 
 | Control / Test | Scope | Verification Rule | Outcome |
 | :--- | :--- | :--- | :--- |
